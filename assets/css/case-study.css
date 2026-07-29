@@ -1,0 +1,537 @@
+/*====================================================
+  PROJECT HERO
+====================================================*/
+
+.project-hero{
+    position: relative;
+    min-height: 760px;
+    padding: 140px 0 100px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(15,23,42,.55),
+            rgba(15,23,42,.55)
+        ),
+        url("../images/greenville-market-banner.webp")
+        center center / cover no-repeat;
+
+    background-color: #0F172A;
+}
+
+.project-hero .container{
+    position: relative;
+    z-index: 2;
+}
+
+.project-category{
+    color: #7DD3FC;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.project-hero h1{
+    max-width: 900px;
+    margin: 20px 0;
+    color: #fff;
+}
+
+.project-hero h2{
+    max-width: 700px;
+    margin-bottom: 50px;
+    color: rgba(255,255,255,.88);
+    font-weight: 400;
+}
+
+/*====================================================
+  PROJECT META
+====================================================*/
+
+.project-meta{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.project-meta div{
+    padding: 25px;
+    border-radius: 18px;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.project-meta h4{
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.project-meta p{
+    color: rgba(255,255,255,.82);
+}
+
+/*====================================================
+  GENERAL SECTION
+====================================================*/
+
+.case-study{
+    padding: 70px 0;
+}
+
+.section-heading{
+    max-width: 760px;
+    margin-bottom: 45px;
+}
+
+.section-heading h2{
+    margin: 15px 0;
+}
+
+.section-heading p,
+.case-study p{
+    line-height: 1.8;
+}
+
+/*====================================================
+  OVERVIEW
+====================================================*/
+
+.overview-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.overview-card{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    border-top:4px solid var(--primary);
+    box-shadow:0 12px 30px rgba(15,23,42,.06);
+}
+
+/*====================================================
+  INSIGHT
+====================================================*/
+
+.insight-layout{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:45px;
+    align-items:start;
+    margin-top:40px;
+}
+
+.content-text p{
+    margin-bottom:22px;
+    line-height:1.9;
+}
+
+.insight-card{
+    position:sticky;
+    top:120px;
+
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    border-left:5px solid var(--primary);
+    box-shadow:0 12px 30px rgba(15,23,42,.08);
+}
+
+.insight-card h3{
+    margin-bottom:18px;
+}
+
+.insight-card ul{
+    padding-left:20px;
+}
+
+.insight-card li{
+    margin-bottom:14px;
+    line-height:1.7;
+}
+
+/*====================================================
+  RESPONSIBILITIES
+====================================================*/
+
+.responsibility-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.responsibility-card{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(15,23,42,.08);
+    transition:.35s;
+}
+
+.responsibility-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(15,23,42,.12);
+}
+
+.responsibility-icon{
+    width:70px;
+    height:70px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:20px;
+
+    border-radius:16px;
+    background:rgba(16,185,129,.10);
+    color:var(--primary);
+    font-size:28px;
+}
+
+.responsibility-card h3{
+    margin-bottom:15px;
+}
+
+/*====================================================
+  WORKFLOW
+====================================================*/
+
+.workflow{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:18px;
+    margin-top:50px;
+}
+
+.workflow-step{
+    width:180px;
+    padding:28px 20px;
+
+    background:#fff;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(15,23,42,.08);
+    transition:.35s;
+}
+
+.workflow-step:hover{
+    transform:translateY(-8px);
+}
+
+.workflow-icon{
+    width:70px;
+    height:70px;
+    margin:0 auto 20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+    background:rgba(16,185,129,.12);
+    color:var(--primary);
+    font-size:30px;
+}
+
+.workflow-arrow{
+    font-size:24px;
+    color:var(--primary);
+}
+
+/*====================================================
+  DELIVERABLES
+====================================================*/
+
+.deliverables-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.deliverable-card{
+    background:#fff;
+    padding:35px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(15,23,42,.08);
+    transition:.35s;
+}
+
+.deliverable-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(15,23,42,.12);
+}
+
+.deliverable-card i{
+    font-size:40px;
+    color:var(--primary);
+    margin-bottom:22px;
+}
+
+.deliverable-card h3{
+    margin-bottom:18px;
+}
+
+.deliverable-card p{
+    line-height:1.8;
+}
+
+/*====================================================
+  BUSINESS IMPACT
+====================================================*/
+
+.business-impact-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.business-impact-card{
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 12px 30px rgba(15,23,42,.08);
+    transition:.35s;
+}
+
+.business-impact-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(15,23,42,.12);
+}
+
+.business-impact-icon{
+    width:70px;
+    height:70px;
+    margin-bottom:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+    background:rgba(16,185,129,.12);
+    color:var(--primary);
+    font-size:30px;
+}
+
+.business-impact-card h3{
+    margin-bottom:16px;
+}
+
+.business-impact-card p{
+    line-height:1.7;
+}
+
+/*====================================================
+  TECHNOLOGY
+====================================================*/
+
+.tech-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.tech-category{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(15,23,42,.08);
+}
+
+.tech-category h3{
+    margin-bottom:22px;
+}
+
+.tech-badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.tech-badges span{
+    padding:10px 16px;
+
+    background:rgba(16,185,129,.10);
+    color:var(--primary);
+
+    border-radius:999px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/*====================================================
+  RESPONSIVE
+====================================================*/
+
+@media (max-width:992px){
+
+    .project-meta,
+    .overview-grid,
+    .responsibility-grid,
+    .business-impact-grid,
+    .tech-grid{
+        grid-template-columns:1fr;
+    }
+
+    .insight-layout{
+        grid-template-columns:1fr;
+    }
+
+    .workflow{
+        flex-direction:column;
+    }
+
+    .workflow-arrow{
+        transform:rotate(90deg);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .project-hero{
+        min-height:auto;
+        padding:120px 0 70px;
+    }
+
+    .case-study{
+        padding:60px 0;
+    }
+
+    .deliverables-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/*====================================================
+  SCROLL REVEAL
+====================================================*/
+
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/*====================================================
+  GITHUB REPOSITORY
+====================================================*/
+
+.github-card{
+
+    display:flex;
+
+    gap:40px;
+
+    align-items:center;
+
+    background:#fff;
+
+    padding:50px;
+
+    border-radius:24px;
+
+    box-shadow:0 18px 45px rgba(15,23,42,.08);
+
+    margin-top:45px;
+
+}
+
+.github-icon{
+
+    width:110px;
+
+    height:110px;
+
+    border-radius:24px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(16,185,129,.12);
+
+    color:var(--primary);
+
+    font-size:54px;
+
+    flex-shrink:0;
+
+}
+
+.github-content{
+
+    flex:1;
+
+}
+
+.github-content h3{
+
+    margin-bottom:18px;
+
+}
+
+.github-content p{
+
+    margin-bottom:25px;
+
+    line-height:1.8;
+
+}
+
+.github-content ul{
+
+    margin-bottom:30px;
+
+    padding-left:20px;
+
+}
+
+.github-content li{
+
+    margin-bottom:12px;
+
+    line-height:1.7;
+
+}
+
+@media(max-width:992px){
+
+    .github-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .github-content ul{
+
+        text-align:left;
+
+    }
+
+}
